@@ -27,7 +27,7 @@ MAPBOX_ACCESS_TOKEN = os.getenv("MAPBOX_ACCESS_TOKEN")
 SECRET_KEY = 'django-insecure-rgw#-d3iv)s60@4361h2dr!e_a%4!%o^)e_(wjs71ezv^=ctm3'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = [
     "localhost",
